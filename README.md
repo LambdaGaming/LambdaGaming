@@ -5,6 +5,8 @@
 
 [Discord Server](https://discord.gg/9RGdUS2)
 
+[Fluxer Community](https://fluxer.gg/hYRqNwQT)
+
 ---
 
 ### Guides & Articles
